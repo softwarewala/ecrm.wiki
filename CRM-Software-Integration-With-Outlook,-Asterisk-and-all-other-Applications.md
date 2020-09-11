@@ -1,11 +1,11 @@
-SugarCRM is open source customer relationship management software specially popular in USA including Utah, Indiana, New York and California. It highly customizable CRM software among all existing CRM (Might be). It help business organizations to increase their productivity and profit.
+CRM is open source customer relationship management software specially popular in USA including Utah, Indiana, New York and California. It highly customizable CRM software among all existing CRM (Might be). It help business organizations to increase their productivity and profit.
 
-SugarCRM Integration is a process to attach some other application functionality in SugarCRM software and improve the over all efficiency. Example - Due to high customization CRM features, any organization can [easily integrate Asterisk Application with SugarCRM](https://www.linkedin.com/feed/update/urn:li:activity:6470210936274714624) and increase the Phone performance during outgoing and incoming.
+CRM Integration is a process to attach some other application functionality in CRM software and improve the over all efficiency. Example - Due to high customization CRM features, any organization can [easily integrate Asterisk Application with CRM ](https://www.linkedin.com/feed/update/urn:li:activity:6470210936274714624) and increase the Phone performance during outgoing and incoming.
  `<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:6470210935909810177" allowfullscreen="" width="504" height="332" frameborder="0"></iframe>`
 
-## How SugarCRM Integrate With Outlook?
+## How CRM Integrate With Outlook?
 
-Outlook is one of the most powerful tool for any organization - via Sugar and outlook integratio, we can easily synchronize whole email, contacts and task to Sugar. 
+Outlook is one of the most powerful tool for any organization - via Sugar and outlook integration, we can easily synchronize whole email, contacts and task to Sugar. 
 Download and Install the plugin
 
     Log into Sugar with your user name and password
@@ -18,7 +18,7 @@ Download and Install the plugin
 
 Note: If asked to enter a password – enter your Outlook password
 2
-Sync your Outlook to SugarCRM
+Sync your Outlook to CRM
 
     Open Outlook
     In the Top Menu, click Tools and select Sugar Options
@@ -49,9 +49,9 @@ You will need to configure your outgoing mail settings, specific server informat
     Click on Configure the Outgoing mail Settings
         Complete all fields in this area and ensure you Sent test Email    
 
-## SugarCRM Asterisk Integration -  
+## CRM Asterisk Integration -  
 
-Sugar Asterisk application integration improves efficiency of your phone communication by giving you more information and more options for each call you make or receive.Gives you an utterly new experience of effective phone communication right in your Sugar and drives your business processes to advanced standards. All incoming and outgoing calls are recorded and available for any kind of further analysis Sugar Asterisk Integration or sugar asterisk dialler or Asterisk Sugar provides click to call, call logs, popups, call history. This will provides complete Call Center Solution or Call Center Software Sugar Custom Module. 
+Sugar Asterisk application integration improves efficiency of your phone communication by giving you more information and more options for each call you make or receive.Gives you an utterly new experience of effective phone communication right in your Sugar and drives your business processes to advanced standards. All incoming and outgoing calls are recorded and available for any kind of further analysis [CRM Asterisk Integration](https://www.anavcloudsoftwares.com/salesforce-integration-services/) or sugar asterisk dialler or Asterisk CRM provides click to call, call logs, popups, call history. This will provides complete Call Center Solution or Call Center Software Sugar Custom Module. 
 
 WebSocket installation and configuration
 
@@ -94,13 +94,13 @@ context - context used for integration with SugarCRM;
 context_spy - context used for spy; 
 
 copy_audio_file - if it is set as “true” the system copies the files of recorded telephone conversations from the from the directory specified in the parameter "dirName" to the directory specified in the parameter "destination". This is necessary if you do not want to give access to the files of recorded calls placed directly in the server where you installed "Asterisk";
-        prefix - If the value of parameter is not equal to 'undefined', then the phone number for outgoing calls (initiated in SugarCRM) will be added to the value of this parameter;
+        prefix - If the value of parameter is not equal to 'undefined', then the phone number for outgoing calls (initiated in CRM) will be added to the value of this parameter;
 
 dirName - path to the directory where the "Asterisk" maintains audio recordings of telephone conversations;
         destination - path to the directory where audio recordings of telephone conversations will be copied;
 
 old_version - “1” if asterisk version is 1.8, 10, 11 and “0” for 12,13.
-sugar_crm_url - SugarCRM URL;
+sugar_crm_url - CRM URL;
 ssl - if “0” WebSocket does not support ssl, if “1” WebSocket supports ssl;
 socket_sugar_crm_url - WebSocket parameters:
     tcp(ssl) - protocol;
@@ -122,4 +122,4 @@ Default launching (when the terminal is closed, WebSocket will be stopped):
 The background execution:
     php -q /ws/AsteriskClient/indexWS.php < /dev/null > script.log &
 
-
+Learn about [Salesforce Outlook Integration](https://www.anavcloudsoftwares.com/salesforce-outlook-integration/) 
